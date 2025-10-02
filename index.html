@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cronômetro online - App Web</title>
+  <meta name="description" content="Cronômetro simples com iniciar/pausar alternável, zerar e tema claro/escuro." />
+ <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <a href="apoio.html">Apoie</a>
+  <div class="card" role="application" aria-label="Cronômetro">
+    <h1>Cronômetro</h1>
+    <p class="lead">Iniciar / Pausar alternam com um único botão.</p>
+
+    <div id="time" class="display" aria-live="polite">00:00:00.000</div>
+
+    <div class="controls">
+      <button id="startStopBtn" class="btn start" aria-pressed="false" aria-label="Iniciar cronômetro">Iniciar</button>
+      <button id="resetBtn" class="btn reset" aria-label="Zerar cronômetro">Zerar</button>
+    </div>
+
+    <div class="theme-toggle">
+      <label for="themeSwitch" class="small">Tema:</label>
+      <button id="themeSwitch" class="btn" aria-pressed="false" aria-label="Alternar tema claro e escuro">Claro / Escuro &#x1F4A1;</button>
+    </div>
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>

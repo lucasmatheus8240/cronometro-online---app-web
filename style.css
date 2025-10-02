@@ -1,0 +1,119 @@
+    :root{
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #000000;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --btn-bg: #e6eefc;
+      --btn-text: var(--text);
+    }
+    [data-theme='dark']{
+      --bg: #0b1220;
+      --card: #0f172a;
+      --text: #e6eef8;
+      --muted: #9aa6b2;
+      --accent: #60a5fa;
+      --btn-bg: #09203a;
+      --btn-text: var(--text);
+    }
+
+    /* Reset básico */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      background:linear-gradient(180deg,var(--bg),var(--card));
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .card{
+      background:var(--card);
+      padding:28px;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(16,24,40,0.12);
+      width:100%;
+      max-width:420px;
+      text-align:center;
+    }
+
+    h1{margin:0 0 8px;font-size:40px}
+    p.lead{margin:0 0 20px;color:var(--muted);font-size:14px}
+
+    .display{
+      font-size:53px;
+      font-weight:600;
+      letter-spacing:1px;
+      margin:18px 0 22px;
+      font-variant-numeric:tabular-nums;
+    }
+
+    .controls{
+      display:flex;
+      gap:12px;
+      justify-content:center;
+      margin-bottom:14px;
+      flex-wrap:wrap;
+    }
+
+    button.btn{
+      border:0;
+      padding:12px 18px;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:600;
+      background:var(--btn-bg);
+      color:var(--btn-text);
+      min-width:110px;
+    }
+
+    button.btn.start{
+      background:linear-gradient(90deg,var(--accent),#4f46e5);
+      color:#fff;
+    }
+
+    button.btn.stop{
+      background:#ef4444;
+      color:#fff;
+    }
+
+    button.btn.reset{
+      background:transparent;
+      border:1px solid rgba(100,116,139,0.12);
+    }
+
+    .theme-toggle{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      margin-top:8px;
+    }
+
+    .small{font-size:12px;color:var(--muted)}
+
+    /* Responsividade */
+    @media (max-width:420px){
+      .display{font-size:40px}
+      button.btn{min-width:100px;padding:10px 14px}
+    }
+  a{
+    background-color: #60a5fa;
+    padding: 14px;
+    border-radius: 3px;
+    color: white;
+    text-align: top;
+    text-decoration: none;
+    margin: 28px;
+    position: fixed;
+    top: 0;
+    left: 0;
+  }
+  a:hover{
+    background-color:darkblue;
+    color: white;
+  }
